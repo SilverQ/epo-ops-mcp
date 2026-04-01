@@ -1,0 +1,26 @@
+{
+  "_comment": [
+    "EPO OPS MCP 서버 설정 파일 — Claude Desktop용",
+    "위치: ~/Library/Application Support/Claude/claude_desktop_config.json (macOS)",
+    "      %APPDATA%\\Claude\\claude_desktop_config.json (Windows)",
+    "      ~/.config/Claude/claude_desktop_config.json (Linux)",
+    "",
+    "EPO_OPS_KEY    : developers.epo.org 에서 발급한 Consumer Key",
+    "EPO_OPS_SECRET : 동일 페이지의 Consumer Secret",
+    "",
+    "python 경로는 'which python3' 또는 'where python' 명령으로 확인하세요.",
+    "서버 파일 경로(args)는 실제 위치에 맞게 수정하세요."
+  ],
+  "mcpServers": {
+    "epo-ops": {
+      "command": "python3",
+      "args": [
+        "/절대경로/epo-ops-mcp/epo_ops_server.py"
+      ],
+      "env": {
+        "EPO_OPS_KEY": "여기에_Consumer_Key_입력",
+        "EPO_OPS_SECRET": "여기에_Consumer_Secret_입력"
+      }
+    }
+  }
+}

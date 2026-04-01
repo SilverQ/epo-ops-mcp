@@ -1,0 +1,8 @@
+# EPO OPS MCP Server 의존 패키지
+# pip install -r requirements.txt
+
+# MCP SDK (Anthropic 공식)
+mcp>=1.0.0
+
+# 비동기 HTTP 클라이언트 (httpx)
+httpx>=0.27.0
